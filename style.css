@@ -264,3 +264,48 @@ padding:70px 20px;
 }
 
 }
+.menu-toggle{
+    display:none;
+    font-size:30px;
+    color:#fff;
+    cursor:pointer;
+}
+
+@media (max-width:768px){
+
+nav{
+    padding:15px 20px;
+}
+
+.menu-toggle{
+    display:block;
+}
+
+nav ul{
+    position:absolute;
+    top:70px;
+    left:-100%;
+    width:100%;
+    background:#222;
+    flex-direction:column;
+    text-align:center;
+    transition:.4s;
+    padding:20px 0;
+}
+
+nav ul.active{
+    left:0;
+}
+
+nav ul li{
+    margin:15px 0;
+}
+
+.hero h1{
+    font-size:35px;
+}
+
+.hero p{
+    font-size:18px;
+}
+}
